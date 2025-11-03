@@ -1,3 +1,7 @@
+![Python](https://img.shields.io/badge/Python-3.x-blue) 
+![Pytest](https://img.shields.io/badge/Tested%20with-Pytest-green)
+
+
 # Chatbot API Testing (Automation)
 
 This mini project checks the behavior of a public chatbot-style API using Python automation tests. 
